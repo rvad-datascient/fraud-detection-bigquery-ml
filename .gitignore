@@ -1,0 +1,41 @@
+# Archivos generados por Python y entornos
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+.venv/
+venv/
+env/
+.devcontainer/
+
+# Credenciales, claves y secretos (específicas, sin bloquear cualquier .json del repo)
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+*secret*
+.env
+.env.*
+!.env.example
+
+# IDEs, checkpoints y sistema operativo
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Datos locales pesados por seguridad
+*.csv
+*.parquet
+*.sqlite
+*.db
