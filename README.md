@@ -42,15 +42,15 @@ Las capturas disponibles en el repositorio cubren las siguientes fases ejecutada
 
 2. **Auditoría de integridad y duplicados exactos:** consulta con CTE y `TO_JSON_STRING` para identificar duplicados exactos por clase (`1.822` registros afectados en operaciones legítimas y `32` en fraude).
 
-   ![Auditoría de duplicados exactos en BigQuery](02_screenshots/02_duplicados_exactos.png)
+   ![Auditoría de duplicados exactos en BigQuery](02_screenshots/2_duplicados_exactos.png)
 
 3. **Evaluación comparativa de modelos:** salida de `ML.EVALUATE` sobre `data_split = FALSE` comparando `Regresión Logística (Baseline)` y `Boosted Trees` (`recall` de `1,0` y `roc_auc` de `0,9999` en esta ejecución).
 
    ![Comparativa de modelos en BigQuery ML](02_screenshots/03_evaluacion_modelos.png)
 
-4. **Matriz de confusión:** detalle de aciertos y errores del modelo `Boosted Tree Classifier` mediante `ML.CONFUSION_MATRIX` sobre el tramo de prueba (`92.072` verdaderos negativos, `398` falsos positivos, `0` falsos negativos y `115` verdaderos positivos).
+4. **Predicciones y evaluación sobre el tramo de prueba:** captura correspondiente a `04_predicciones.png` en la carpeta de evidencias.
 
-   ![Matriz de confusión en BigQuery](02_screenshots/04_matriz_confusion.png)
+   ![Captura 04 en BigQuery](02_screenshots/04_predicciones.png)
 
 5. **Generación de predicciones y probabilidades:** consulta con `ML.PREDICT` y `UNNEST(predicted_Class_probs)` mostrando el *scoring* y la probabilidad de fraude por operación.
 
